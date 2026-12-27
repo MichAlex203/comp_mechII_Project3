@@ -174,11 +174,7 @@ The third part investigates the forced dynamic response of the beam under harmon
 The governing equation becomes:
 
 $$
-\mathbf{M}\ddot{\mathbf{u}}(t)
-+
-\mathbf{K}\mathbf{u}(t)
-=
-\mathbf{F}(t)
+\mathbf{M}\ddot{\mathbf{u}}(t) + \mathbf(K)\mathbf{u}(t) = \mathbf{F}(t)
 $$
 
 The analysis starts from zero initial displacement and zero initial velocity.
