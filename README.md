@@ -70,11 +70,7 @@ A consistent element mass matrix is also formulated to account for the beam's di
 The global equations of motion are:
 
 $$
-\mathbf{M}\ddot{\mathbf{u}}(t)
-+
-\mathbf{K}\mathbf{u}(t)
-=
-\mathbf{F}(t)
+\mathbf{M}\ddot{\mathbf{u}}(t) + \mathbf{K}\mathbf{u}(t) = \mathbf{F}(t)
 $$
 
 where:
@@ -187,10 +183,10 @@ The integration parameters are:
 
 | Parameter | Symbol | Value |
 |---|---|---:|
-| Time step | \(\Delta t\) | \(10^{-5}\) s |
-| Integration parameter | \(\alpha\) | 0.25 |
-| Integration parameter | \(\beta\) | 0.5 |
-| Simulation duration | \(t_{\mathrm{end}}\) | 1.5 s |
+| Time step | $$\Delta t$$ | $$10^{-5}$$ s |
+| Integration parameter | $$\alpha$$ | 0.25 |
+| Integration parameter | $$\beta$$ | 0.5 |
+| Simulation duration | $$t_{\mathrm{end}}$$ | 1.5 s |
 
 The selected parameters correspond to the average acceleration Newmark scheme.
 
@@ -249,13 +245,13 @@ The structure under investigation is a circular cantilever beam, fixed at one en
 
 | Parameter | Symbol | Value |
 |---|---|---:|
-| Young's modulus | \(E\) | 210 GPa |
-| Material density | \(\rho\) | 7850 kg/m³ |
-| Beam length | \(L\) | 2.0 m |
-| Beam radius | \(R\) | 0.02 m |
-| Cross-sectional area | \(A\) | \(\pi R^2\) |
-| Second moment of area | \(I\) | \(\pi R^4/4\) |
-| Number of elements | \(n_e\) | 8 |
+| Young's modulus | $$E$$ | 210 GPa |
+| Material density | $$\rho$$ | 7850 kg/m³ |
+| Beam length | $$L$$ | 2.0 m |
+| Beam radius | $$R$$ | 0.02 m |
+| Cross-sectional area | $$A$$ | $$\pi R^2$$ |
+| Second moment of area | $$I$$ | $$\pi R^4/4$$ |
+| Number of elements | $$n_e$$ | 8 |
 
 The beam is assumed to have a uniform circular cross-section and homogeneous, isotropic, linearly elastic material properties.
 
